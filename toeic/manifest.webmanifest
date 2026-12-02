@@ -1,0 +1,17 @@
+{
+  "name": "ศัพท์ TOEIC — บัตรคำและฝึกประโยค",
+  "short_name": "ศัพท์ TOEIC",
+  "description": "ท่องศัพท์ TOEIC 300 คำด้วยบัตรคำและระบบทวนซ้ำ พร้อมฝึกเติมคำในประโยค",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF1FF",
+  "theme_color": "#3B4CFF",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
